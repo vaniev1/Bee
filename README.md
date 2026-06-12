@@ -4,7 +4,7 @@
 
 **Твой личный AI, который живёт на компьютере. Без интернета, без подписок, без слежки.**
 
-[🌐 Сайт](https://USERNAME.github.io/REPO)· [⬇️ Скачать](https://github.com/vaniev1/Bee/releases) 
+[🌐 Сайт](https://bee-agentic.github.io/Bee/)· [⬇️ Скачать](https://github.com/vaniev1/Bee/releases) 
 </div>
 
 ---
