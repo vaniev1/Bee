@@ -4,7 +4,7 @@
 
 **Твой личный AI, который живёт на компьютере. Без интернета, без подписок, без слежки.**
 
-[🌐 Сайт](https://USERNAME.github.io/REPO)
+[🌐 Сайт](https://USERNAME.github.io/REPO)· [⬇️ Скачать](https://github.com/vaniev1/Bee/releases) 
 </div>
 
 ---
@@ -44,7 +44,7 @@ Bee Agent — это умный помощник, как ChatGPT, но он ра
 
 | Система | Статус | Ссылка |
 |---------|--------|--------|
-| 🍎 macOS (Apple Silicon) | ✅ Готово | [Скачать .dmg](https://github.com/USERNAME/REPO/releases/latest) |
+| 🍎 macOS (Apple Silicon) | ✅ Готово | [Скачать .dmg](https://github.com/vaniev1/Bee/releases) |
 | 🪟 Windows | ⏳ Скоро | Следи за обновлениями |
 | 🐧 Linux | ⏳ Скоро | Следи за обновлениями |
 
